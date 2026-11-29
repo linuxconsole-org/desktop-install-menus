@@ -31,6 +31,7 @@ then
 fi
 
 # WTF some app / icons not are not enable sometimes 
+sleep 2
 touch /root/Desktop/*.desktop
 touch /usr/share/applications/*.desktop
 

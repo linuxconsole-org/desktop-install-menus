@@ -1,0 +1,13 @@
+# wget jukebox.linuxconsole.org/testing/fix-lc2022rc1
+# cat fix-lc2022rc1 >> /ydfs/config/env
+
+echo "Nothing to do"
+# wget  http://jukebox.linuxconsole.org/ydfs/xorg
+# wget  http://jukebox.linuxconsole.org/ydfs/desktop
+# mv desktop /ydfs/start
+# mv xorg /ydfs/start
+# chmod +x /ydfs/start/*
+#
+#wget -q https://raw.githubusercontent.com/linuxconsole-org/ydfs2/refs/heads/2.12/2.12/init-x86/ydfs/fix/flatpak-desktop
+#mv flatpak-desktop /ydfs/fix/
+#chmod +x /ydfs/fix/flatpak-desktop
