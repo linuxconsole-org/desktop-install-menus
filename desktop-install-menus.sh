@@ -10,7 +10,7 @@ do
   mv $basename $dirname
 done
 
-for file in usr/bin/install-flatpak
+for file in usr/bin/install-flatpak usr/bin/create-flatpak-loop-disk
 do
   dirname=$( dirname $file )
   basename=$( basename $file )
