@@ -21,10 +21,16 @@ do
   chmod +x $dirname/$basename
 done
 
-[ ! -e /root/local/.share/applications/opkg.desktop ] && install -d /root/.local/share/applications && wget -q https://opkg.linuxconsole.org/linuxconsole/2.12/usr/share/applications/opkg.desktop -O /root/.local/share/applications/opkg.desktop && cp /root/.local/share/applications/opkg.desktop /root/Desktop && cp /usr/share/applications/install-* /root/Desktop
+if [ ! -e /root/local/.share/applications/opkg.desktop ] 
+then
+	install -d /root/Desktop
+	install -d /root/.local/share/applications 
+	wget -q https://opkg.linuxconsole.org/linuxconsole/2.12/usr/share/applications/opkg.desktop -O /root/.local/share/applications/opkg.desktop 
+	cp /root/.local/share/applications/opkg.desktop /root/Desktop 
+	cp /usr/share/applications/install-* /root/Desktop
+fi
 
-# WTF ??
-
+# WTF some app / icons not are not enable sometimes 
 touch /root/Desktop/*.desktop
 touch /usr/share/applications/*.desktop
 
