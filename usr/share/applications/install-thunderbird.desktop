@@ -5,4 +5,4 @@ Exec=/ydfs/add/software thunderbird
 Terminal=false
 Icon=thunderbird
 Type=Application
-Categories=Install 
+Categories=Network
