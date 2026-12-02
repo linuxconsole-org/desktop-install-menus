@@ -36,7 +36,7 @@ cp /home/linuxconsole2026/x86_64/share/icons/hicolor/48x48/apps/carla*  /share/p
 #sleep 2
 #touch /root/Desktop/*.desktop
 #touch /usr/share/applications/*.desktop
-
+xdg-desktop-menu forceupdate
 update-desktop-database
 
 # [ -e /home/linuxconsole2026/x86_64/share/applications/org.gnome.Glade.desktop ] && rm /home/linuxconsole2026/x86_64/share/applications/org.gnome.Glade.desktop
