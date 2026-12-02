@@ -6,3 +6,4 @@ Terminal=false
 Icon=thunderbird
 Type=Application
 Categories=Network
+MimeType=x-scheme-handler/mailto
