@@ -32,8 +32,8 @@ then
 	cp /usr/share/applications/install-* /root/Desktop
 
 	[ -e /media/MultiOS-EFI/ ] && [ -e /disk/MultiOS-USB/ ] && INSTALL_FLATPAK_LOOP=OK
-	[ -e /ventoy/hook/debian/linuxconsole-hook.sh ] && [ -e /disk/MultiOS-USB/ ] && INSTALL_FLATPAK_LOOP=OK
-        [ "$INSTALL_FLATPAK_LOOP" = "OK" ] && wget -q https://opkg.linuxconsole.org/linuxconsole/2.12/usr/share/applications/create-flatpak-loop-disk.desktop -O /root/.local/share/applications/create-flatpak-loop-disk.desktop
+	[ -e /ventoy/hook/debian/linuxconsole-hook.sh ] && INSTALL_FLATPAK_LOOP=OK
+        [ "$INSTALL_FLATPAK_LOOP" = "OK" ] && wget -q https://opkg.linuxconsole.org/linuxconsole/2.12/usr/share/applications/create-flatpak-loop-disk.desktop -O /root/Desktop/create-flatpak-loop-disk.desktop
 fi
 
 
