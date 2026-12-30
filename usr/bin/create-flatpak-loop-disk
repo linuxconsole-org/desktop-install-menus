@@ -13,6 +13,7 @@ echo "$FREEGSIZE""Go"" / ""$FULLGSIZE""Go"
 [ -e /disk/flatpak.loop ] && zenity --error --text="/disk/flatpak.loop exists" && exit 1
 
 [ -e /media/MultiOS-EFI/ ] && [ -e /disk/MultiOS-USB/ ] && INSTALL_FLATPAK_LOOP=OK
+[ -e /ventoy/hook/debian/linuxconsole-hook.sh ] && [ -e /disk/MultiOS-USB/ ] && INSTALL_FLATPAK_LOOP=OK
 
 if [ "$INSTALL_FLATPAK_LOOP" = "OK" ] && [ ! -e /disk/flatpak.loop ]
 then

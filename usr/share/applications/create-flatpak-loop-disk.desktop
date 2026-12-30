@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=Create Flatpak loop disk
+GenericName=Create Flatpak loop disk
+Exec=create-flatpak-loop-disk
+Terminal=false
+Icon=flatpak
+Type=Application
+Categories=System

@@ -30,7 +30,12 @@ then
 	wget -q https://opkg.linuxconsole.org/linuxconsole/2.12/usr/share/applications/opkg.desktop -O /root/.local/share/applications/opkg.desktop 
 	cp /root/.local/share/applications/opkg.desktop /root/Desktop 
 	cp /usr/share/applications/install-* /root/Desktop
+
+	[ -e /media/MultiOS-EFI/ ] && [ -e /disk/MultiOS-USB/ ] && INSTALL_FLATPAK_LOOP=OK
+	[ -e /ventoy/hook/debian/linuxconsole-hook.sh ] && [ -e /disk/MultiOS-USB/ ] && INSTALL_FLATPAK_LOOP=OK
+        [ "$INSTALL_FLATPAK_LOOP" = "OK" ] && wget -q https://opkg.linuxconsole.org/linuxconsole/2.12/usr/share/applications/create-flatpak-loop-disk.desktop -O /root/.local/share/applications/create-flatpak-loop-disk.desktop
 fi
+
 
 cp /home/linuxconsole2026/x86_64/share/icons/hicolor/48x48/apps/carla*  /share/pixmaps
 
