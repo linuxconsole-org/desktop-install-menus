@@ -10,7 +10,7 @@ if [ ! "$FREEMEG" -gt "4000" ] && [ ! -e /media/ydfs/ydfs.cfg ] && [ ! -e /disk/
 then
 #  echo "Free mem : $FREEMEG, OK"
 #else
-  echo "$FREEMEG Mb is not enough free memory, please visit https://github.com/linuxconsole-org/ydfs2/blob/2.12/TIPS.md"
+  echo "$FREEMEG Mb is not enough free memory, please visit https://github.com/linuxconsole-org/ydfs2/blob/2.12/docs/docs/flatpak.md"
   read key
   exit 1
 fi
